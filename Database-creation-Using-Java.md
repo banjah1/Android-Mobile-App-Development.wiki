@@ -1,0 +1,1 @@
+The Java code is already available on the link provided. I believe if you copy the code, you will be able to create an SQLite database. But, one must understand that SQLite is a lightweight database system. To create a full-fledged database, choose among the leading database management systems - like DynamoDB, SQLServer, or Oracle.
